@@ -33,7 +33,7 @@ coverage[toml]==7.6.10
     # via pytest-cov
 distlib==0.3.9
     # via virtualenv
-django==5.1.7
+django==5.1.15
     # via
     #   -r requirements.txt
     #   django-cors-headers
@@ -65,7 +65,7 @@ factory-boy==3.3.1
     # via -r requirements-dev.in
 faker==33.3.1
     # via factory-boy
-filelock==3.16.1
+filelock==3.20.1
     # via virtualenv
 gunicorn==23.0.0
     # via -r requirements.txt
@@ -140,7 +140,7 @@ referencing==0.35.1
     #   -r requirements.txt
     #   jsonschema
     #   jsonschema-specifications
-requests==2.32.3
+requests==2.32.4
     # via
     #   -r requirements.txt
     #   djangorestframework-stubs
@@ -178,7 +178,7 @@ uritemplate==4.1.1
     # via
     #   -r requirements.txt
     #   drf-spectacular
-urllib3==2.3.0
+urllib3==2.6.3
     # via
     #   -r requirements.txt
     #   requests
@@ -187,6 +187,7 @@ virtualenv==20.28.1
     # via pre-commit
 wheel==0.45.1
     # via pip-tools
+
 # The following packages are considered to be unsafe in a requirements file:
 # pip
 # setuptools
